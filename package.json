@@ -1,16 +1,10 @@
 {
   "name": "blog-preview-card",
   "version": "1.0.0",
-  "description": "Simple Express server for blog preview card",
-  "main": "server.js",
+  "description": "Simple static blog preview card",
+  "main": "index.html",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
-  },
-  "dependencies": {
-    "express": "^4.18.2"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.10"
+    "start": "http-server . -p 3000 -c-1",
+    "dev": "http-server . -p 3000 --cors -o -c-1"
   }
 }
